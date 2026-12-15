@@ -1,4 +1,4 @@
-# Online Learning Platform Analyzer
+# Online Learning Platform Analyzer (HCL Capstone Pj 3)
 
 An interactive learning analytics dashboard built using Python and Streamlit to analyze student performance, course engagement, assessment results, and identify students who may be at risk of failing.
 
